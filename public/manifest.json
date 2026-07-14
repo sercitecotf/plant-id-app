@@ -1,0 +1,10 @@
+{
+  "name": "Identifica tu Planta",
+  "short_name": "Identifica Planta",
+  "description": "Identifica plantas con la cámara del móvil y descubre si son medicinales o tóxicas.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#166534",
+  "icons": []
+}

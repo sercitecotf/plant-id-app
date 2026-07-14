@@ -1,0 +1,372 @@
+[
+  {
+    "scientificName": "Aloe vera",
+    "commonNames": ["Aloe vera", "Sábila"],
+    "family": "Asphodelaceae",
+    "category": "medicinal",
+    "description": "Planta suculenta cuyo gel interior de las hojas se usa tradicionalmente para el cuidado de la piel.",
+    "medicinalUses": ["Alivio de quemaduras leves y irritaciones cutáneas", "Hidratante para heridas superficiales"],
+    "toxicityWarning": "El látex amarillo de la hoja (no el gel) puede ser irritante y laxante si se ingiere en cantidad.",
+    "sources": ["EMA - Community herbal monograph on Aloe vera"]
+  },
+  {
+    "scientificName": "Matricaria chamomilla",
+    "commonNames": ["Manzanilla"],
+    "family": "Asteraceae",
+    "category": "medicinal",
+    "description": "Hierba aromática cuyas flores se usan en infusión desde hace siglos.",
+    "medicinalUses": ["Digestiva, alivia molestias gástricas", "Efecto calmante leve", "Antiinflamatorio tópico"],
+    "toxicityWarning": "Puede provocar alergia en personas sensibles a las Asteráceas.",
+    "sources": ["EMA - Community herbal monograph on Matricaria chamomilla"]
+  },
+  {
+    "scientificName": "Mentha piperita",
+    "commonNames": ["Menta", "Menta piperita"],
+    "family": "Lamiaceae",
+    "category": "medicinal",
+    "description": "Planta aromática usada tradicionalmente para problemas digestivos.",
+    "medicinalUses": ["Alivio de digestiones pesadas", "Descongestivo leve"],
+    "toxicityWarning": "El aceite esencial puro puede ser tóxico en niños pequeños; evitar aplicación en su cara.",
+    "sources": ["EMA - Community herbal monograph on Mentha x piperita"]
+  },
+  {
+    "scientificName": "Lavandula angustifolia",
+    "commonNames": ["Lavanda"],
+    "family": "Lamiaceae",
+    "category": "medicinal",
+    "description": "Arbusto aromático mediterráneo, usado tradicionalmente por su aroma relajante.",
+    "medicinalUses": ["Ayuda relajante leve", "Uso tradicional para el estrés y la conciliación del sueño"],
+    "toxicityWarning": "El aceite esencial puede irritar la piel sin diluir.",
+    "sources": ["EMA - Community herbal monograph on Lavandula angustifolia"]
+  },
+  {
+    "scientificName": "Taraxacum officinale",
+    "commonNames": ["Diente de león"],
+    "family": "Asteraceae",
+    "category": "medicinal",
+    "description": "Planta silvestre común, hojas y raíz usadas tradicionalmente como diurético.",
+    "medicinalUses": ["Uso tradicional como diurético leve", "Apoyo digestivo"],
+    "toxicityWarning": "Puede causar alergia cutánea por contacto con el látex en personas sensibles.",
+    "sources": ["EMA - Community herbal monograph on Taraxacum officinale"]
+  },
+  {
+    "scientificName": "Eucalyptus globulus",
+    "commonNames": ["Eucalipto"],
+    "family": "Myrtaceae",
+    "category": "medicinal",
+    "description": "Árbol de hoja perenne, sus hojas se usan tradicionalmente para vías respiratorias.",
+    "medicinalUses": ["Descongestivo respiratorio en inhalaciones", "Uso tradicional en resfriados"],
+    "toxicityWarning": "El aceite esencial puro es tóxico si se ingiere, especialmente en niños.",
+    "sources": ["EMA - Community herbal monograph on Eucalyptus globulus"]
+  },
+  {
+    "scientificName": "Salvia rosmarinus",
+    "commonNames": ["Romero", "Rosmarinus officinalis"],
+    "family": "Lamiaceae",
+    "category": "medicinal",
+    "description": "Arbusto aromático mediterráneo muy usado en cocina y medicina tradicional.",
+    "medicinalUses": ["Uso tradicional digestivo", "Estimulante circulatorio leve en uso tópico"],
+    "toxicityWarning": "En dosis muy altas el aceite esencial puede ser neurotóxico; evitar en embarazo sin supervisión.",
+    "sources": ["EMA - Community herbal monograph on Rosmarinus officinalis"]
+  },
+  {
+    "scientificName": "Thymus vulgaris",
+    "commonNames": ["Tomillo"],
+    "family": "Lamiaceae",
+    "category": "medicinal",
+    "description": "Planta aromática mediterránea, usada tradicionalmente para la tos.",
+    "medicinalUses": ["Uso tradicional como expectorante", "Propiedades antisépticas leves"],
+    "toxicityWarning": "El aceite esencial puro puede irritar mucosas y piel.",
+    "sources": ["EMA - Community herbal monograph on Thymus vulgaris"]
+  },
+  {
+    "scientificName": "Urtica dioica",
+    "commonNames": ["Ortiga", "Ortiga mayor"],
+    "family": "Urticaceae",
+    "category": "ambas",
+    "description": "Planta silvestre cuyos pelos urticantes producen irritación al contacto, pero se usa cocinada o en infusión.",
+    "medicinalUses": ["Uso tradicional diurético", "Aporte nutricional (hierro) una vez cocinada"],
+    "toxicityWarning": "El contacto directo con la planta fresca causa irritación cutánea dolorosa (urticaria de contacto).",
+    "sources": ["EMA - Community herbal monograph on Urtica dioica"]
+  },
+  {
+    "scientificName": "Echinacea purpurea",
+    "commonNames": ["Equinácea"],
+    "family": "Asteraceae",
+    "category": "medicinal",
+    "description": "Planta norteamericana usada tradicionalmente para apoyar las defensas.",
+    "medicinalUses": ["Uso tradicional para síntomas de resfriado", "Apoyo del sistema inmunitario"],
+    "toxicityWarning": "Puede causar reacciones alérgicas en personas sensibles a las Asteráceas.",
+    "sources": ["EMA - Community herbal monograph on Echinacea purpurea"]
+  },
+  {
+    "scientificName": "Valeriana officinalis",
+    "commonNames": ["Valeriana"],
+    "family": "Caprifoliaceae",
+    "category": "medicinal",
+    "description": "Planta cuya raíz se usa tradicionalmente para favorecer el descanso.",
+    "medicinalUses": ["Uso tradicional para el nerviosismo leve y ayuda a conciliar el sueño"],
+    "toxicityWarning": "Puede causar somnolencia; evitar combinar con alcohol u otros sedantes.",
+    "sources": ["EMA - Community herbal monograph on Valeriana officinalis"]
+  },
+  {
+    "scientificName": "Hypericum perforatum",
+    "commonNames": ["Hierba de San Juan", "Corazoncillo"],
+    "family": "Hypericaceae",
+    "category": "medicinal",
+    "description": "Planta de flores amarillas usada tradicionalmente para el ánimo.",
+    "medicinalUses": ["Uso tradicional para estados de ánimo bajo leve"],
+    "toxicityWarning": "Interactúa con muchos medicamentos (anticonceptivos, anticoagulantes, antidepresivos) y provoca fotosensibilidad; consulta médica obligatoria antes de usarla.",
+    "sources": ["EMA - Community herbal monograph on Hypericum perforatum"]
+  },
+  {
+    "scientificName": "Glycyrrhiza glabra",
+    "commonNames": ["Regaliz"],
+    "family": "Fabaceae",
+    "category": "ambas",
+    "description": "Planta cuya raíz se usa tradicionalmente como expectorante y para molestias digestivas.",
+    "medicinalUses": ["Uso tradicional expectorante", "Alivio de molestias digestivas leves"],
+    "toxicityWarning": "El consumo prolongado o en exceso puede elevar la tensión arterial y alterar el potasio; no recomendado en hipertensión.",
+    "sources": ["EMA - Community herbal monograph on Glycyrrhiza glabra"]
+  },
+  {
+    "scientificName": "Calendula officinalis",
+    "commonNames": ["Caléndula"],
+    "family": "Asteraceae",
+    "category": "medicinal",
+    "description": "Planta de flores anaranjadas usada tradicionalmente para la piel.",
+    "medicinalUses": ["Uso tradicional para heridas leves e irritaciones cutáneas"],
+    "toxicityWarning": "Puede causar alergia en personas sensibles a las Asteráceas.",
+    "sources": ["EMA - Community herbal monograph on Calendula officinalis"]
+  },
+  {
+    "scientificName": "Nerium oleander",
+    "commonNames": ["Adelfa"],
+    "family": "Apocynaceae",
+    "category": "toxica",
+    "description": "Arbusto ornamental muy común en jardines y setos mediterráneos.",
+    "medicinalUses": [],
+    "toxicityWarning": "MUY TÓXICA. Todas sus partes contienen glucósidos cardíacos; la ingestión puede causar arritmias graves e incluso la muerte. No tocar los ojos tras manipularla y mantener alejada de niños y mascotas.",
+    "sources": ["ANSES", "Toxicología clínica - plantas ornamentales tóxicas"]
+  },
+  {
+    "scientificName": "Digitalis purpurea",
+    "commonNames": ["Digital", "Dedalera"],
+    "family": "Plantaginaceae",
+    "category": "toxica",
+    "description": "Planta de flores tubulares moradas, común en zonas templadas y jardines.",
+    "medicinalUses": [],
+    "toxicityWarning": "MUY TÓXICA. Contiene glucósidos cardíacos (origen histórico de la digoxina); la ingestión provoca alteraciones cardíacas graves. Solo debe usarse como fármaco bajo supervisión médica estricta, nunca como planta.",
+    "sources": ["ANSES", "Toxicología clínica"]
+  },
+  {
+    "scientificName": "Conium maculatum",
+    "commonNames": ["Cicuta"],
+    "family": "Apiaceae",
+    "category": "toxica",
+    "description": "Planta silvestre parecida al perejil o la zanahoria silvestre, frecuente confusión peligrosa.",
+    "medicinalUses": [],
+    "toxicityWarning": "MORTAL. Contiene coniína, un potente neurotóxico. La ingestión de una pequeña cantidad puede ser letal. Se confunde fácilmente con plantas comestibles de la familia Apiaceae; extrema precaución.",
+    "sources": ["ANSES", "Toxicología clínica"]
+  },
+  {
+    "scientificName": "Atropa belladonna",
+    "commonNames": ["Belladona"],
+    "family": "Solanaceae",
+    "category": "toxica",
+    "description": "Planta con bayas negras brillantes, muy tóxica en toda su estructura.",
+    "medicinalUses": [],
+    "toxicityWarning": "MORTAL. Contiene alcaloides tropánicos (atropina, escopolamina); pocas bayas pueden ser letales, especialmente en niños.",
+    "sources": ["ANSES", "Toxicología clínica"]
+  },
+  {
+    "scientificName": "Datura stramonium",
+    "commonNames": ["Estramonio", "Higuera loca"],
+    "family": "Solanaceae",
+    "category": "toxica",
+    "description": "Planta de flores blancas en forma de trompeta y frutos espinosos.",
+    "medicinalUses": [],
+    "toxicityWarning": "MUY TÓXICA. Contiene alcaloides tropánicos que causan delirio, alucinaciones y pueden ser mortales en dosis altas.",
+    "sources": ["ANSES", "Toxicología clínica"]
+  },
+  {
+    "scientificName": "Ricinus communis",
+    "commonNames": ["Ricino"],
+    "family": "Euphorbiaceae",
+    "category": "toxica",
+    "description": "Arbusto ornamental de hojas grandes, cultivado también por su aceite.",
+    "medicinalUses": [],
+    "toxicityWarning": "Las semillas contienen ricina, una de las toxinas naturales más potentes; masticar unas pocas semillas puede ser mortal.",
+    "sources": ["ANSES", "Toxicología clínica"]
+  },
+  {
+    "scientificName": "Taxus baccata",
+    "commonNames": ["Tejo"],
+    "family": "Taxaceae",
+    "category": "toxica",
+    "description": "Conífera de hoja perenne con arilos rojos, común en jardines y setos.",
+    "medicinalUses": [],
+    "toxicityWarning": "Todas las partes (excepto el arilo rojo carnoso, no las semillas) son muy tóxicas por taxinas; puede causar parada cardíaca.",
+    "sources": ["ANSES", "Toxicología clínica"]
+  },
+  {
+    "scientificName": "Viscum album",
+    "commonNames": ["Muérdago"],
+    "family": "Santalaceae",
+    "category": "toxica",
+    "description": "Planta semiparásita de bayas blancas, típica decoración navideña.",
+    "medicinalUses": [],
+    "toxicityWarning": "Las bayas y hojas son tóxicas si se ingieren, causando molestias digestivas y, en dosis altas, alteraciones cardíacas. Mantener fuera del alcance de niños y mascotas.",
+    "sources": ["ANSES", "Toxicología clínica"]
+  },
+  {
+    "scientificName": "Hedera helix",
+    "commonNames": ["Hiedra"],
+    "family": "Araliaceae",
+    "category": "toxica",
+    "description": "Planta trepadora muy común como ornamental de exterior.",
+    "medicinalUses": [],
+    "toxicityWarning": "Las hojas y bayas son tóxicas si se ingieren, causando irritación digestiva; la savia puede irritar la piel.",
+    "sources": ["ANSES", "Toxicología clínica"]
+  },
+  {
+    "scientificName": "Convallaria majalis",
+    "commonNames": ["Lirio de los valles", "Muguete"],
+    "family": "Asparagaceae",
+    "category": "toxica",
+    "description": "Planta de flores blancas acampanadas muy aromáticas, popular en jardines.",
+    "medicinalUses": [],
+    "toxicityWarning": "MUY TÓXICA. Contiene glucósidos cardíacos similares a la digital; todas sus partes, incluida el agua del jarrón, son peligrosas.",
+    "sources": ["ANSES", "Toxicología clínica"]
+  },
+  {
+    "scientificName": "Dieffenbachia seguine",
+    "commonNames": ["Dieffenbachia", "Difenbaquia", "Caña muda"],
+    "family": "Araceae",
+    "category": "toxica",
+    "description": "Planta de interior muy popular por sus grandes hojas moteadas.",
+    "medicinalUses": [],
+    "toxicityWarning": "Contiene oxalato de calcio; masticarla causa dolor intenso e inflamación de boca y garganta, pudiendo dificultar la respiración. Mantener alejada de niños y mascotas.",
+    "sources": ["ANSES", "Toxicología clínica - plantas de interior"]
+  },
+  {
+    "scientificName": "Epipremnum aureum",
+    "commonNames": ["Potos"],
+    "family": "Araceae",
+    "category": "toxica",
+    "description": "Planta trepadora de interior muy común y de fácil cuidado.",
+    "medicinalUses": [],
+    "toxicityWarning": "Contiene oxalato de calcio; su ingestión causa irritación dolorosa de boca y garganta, sobre todo en niños y mascotas.",
+    "sources": ["ANSES", "Toxicología clínica - plantas de interior"]
+  },
+  {
+    "scientificName": "Spathiphyllum wallisii",
+    "commonNames": ["Espatifilo", "Cuna de Moisés"],
+    "family": "Araceae",
+    "category": "toxica",
+    "description": "Planta de interior con flores blancas, muy habitual en oficinas y hogares.",
+    "medicinalUses": [],
+    "toxicityWarning": "Contiene oxalato de calcio; la ingestión causa irritación de boca y garganta, y molestias digestivas.",
+    "sources": ["ANSES", "Toxicología clínica - plantas de interior"]
+  },
+  {
+    "scientificName": "Euphorbia pulcherrima",
+    "commonNames": ["Poinsettia", "Flor de Pascua"],
+    "family": "Euphorbiaceae",
+    "category": "toxica",
+    "description": "Planta ornamental típica de Navidad, de brácteas rojas.",
+    "medicinalUses": [],
+    "toxicityWarning": "La savia lechosa irrita la piel y los ojos; su ingestión puede causar molestias digestivas, aunque su toxicidad suele ser leve-moderada.",
+    "sources": ["ANSES", "Toxicología clínica - plantas de interior"]
+  },
+  {
+    "scientificName": "Rhododendron simsii",
+    "commonNames": ["Azalea"],
+    "family": "Ericaceae",
+    "category": "toxica",
+    "description": "Arbusto de flores vistosas, muy usado como planta de interior y jardín.",
+    "medicinalUses": [],
+    "toxicityWarning": "Contiene grayanotoxinas; la ingestión de hojas o flores puede causar alteraciones cardíacas y digestivas graves.",
+    "sources": ["ANSES", "Toxicología clínica"]
+  },
+  {
+    "scientificName": "Cyclamen persicum",
+    "commonNames": ["Ciclamen"],
+    "family": "Primulaceae",
+    "category": "toxica",
+    "description": "Planta de interior con flores vistosas, muy común en otoño e invierno.",
+    "medicinalUses": [],
+    "toxicityWarning": "El tubérculo es tóxico si se ingiere, causando vómitos y diarrea intensos; en dosis altas puede afectar al corazón.",
+    "sources": ["ANSES", "Toxicología clínica - plantas de interior"]
+  },
+  {
+    "scientificName": "Solanum nigrum",
+    "commonNames": ["Hierba mora"],
+    "family": "Solanaceae",
+    "category": "toxica",
+    "description": "Planta silvestre común con bayas negras que maduran en racimos.",
+    "medicinalUses": [],
+    "toxicityWarning": "Las bayas verdes y el resto de la planta contienen solanina; su ingestión puede causar trastornos digestivos y neurológicos.",
+    "sources": ["ANSES", "Toxicología clínica"]
+  },
+  {
+    "scientificName": "Sambucus nigra",
+    "commonNames": ["Saúco"],
+    "family": "Adoxaceae",
+    "category": "ambas",
+    "description": "Arbusto de flores blancas y bayas oscuras, usado tradicionalmente en infusiones.",
+    "medicinalUses": ["Uso tradicional de las flores para resfriados", "Efecto diaforético leve"],
+    "toxicityWarning": "Las hojas, corteza, raíces y bayas crudas o poco maduras contienen compuestos cianogénicos y son tóxicas; solo las flores y las bayas bien maduras y cocinadas se consideran seguras.",
+    "sources": ["EMA - Community herbal monograph on Sambucus nigra"]
+  },
+  {
+    "scientificName": "Achillea millefolium",
+    "commonNames": ["Milenrama"],
+    "family": "Asteraceae",
+    "category": "medicinal",
+    "description": "Hierba silvestre de flores pequeñas agrupadas, común en prados.",
+    "medicinalUses": ["Uso tradicional para molestias digestivas leves", "Uso tópico en heridas menores"],
+    "toxicityWarning": "Puede causar alergia en personas sensibles a las Asteráceas y fotosensibilidad en uso prolongado.",
+    "sources": ["EMA - Community herbal monograph on Achillea millefolium"]
+  },
+  {
+    "scientificName": "Plantago major",
+    "commonNames": ["Llantén"],
+    "family": "Plantaginaceae",
+    "category": "medicinal",
+    "description": "Planta silvestre de hojas anchas, muy común en caminos y jardines.",
+    "medicinalUses": ["Uso tradicional para la tos e irritación de garganta", "Uso tópico en pequeñas heridas"],
+    "toxicityWarning": "No se conocen riesgos relevantes en uso tradicional habitual.",
+    "sources": ["EMA - Community herbal monograph on Plantago major"]
+  },
+  {
+    "scientificName": "Melissa officinalis",
+    "commonNames": ["Melisa", "Toronjil"],
+    "family": "Lamiaceae",
+    "category": "medicinal",
+    "description": "Hierba aromática de aroma cítrico, usada tradicionalmente para relajar.",
+    "medicinalUses": ["Uso tradicional para el nerviosismo leve y molestias digestivas"],
+    "toxicityWarning": "Puede potenciar la somnolencia si se combina con sedantes.",
+    "sources": ["EMA - Community herbal monograph on Melissa officinalis"]
+  },
+  {
+    "scientificName": "Passiflora incarnata",
+    "commonNames": ["Pasiflora"],
+    "family": "Passifloraceae",
+    "category": "medicinal",
+    "description": "Planta trepadora de flores llamativas, usada tradicionalmente como relajante.",
+    "medicinalUses": ["Uso tradicional para el nerviosismo leve y ayuda a conciliar el sueño"],
+    "toxicityWarning": "Puede causar somnolencia; evitar combinar con alcohol u otros sedantes.",
+    "sources": ["EMA - Community herbal monograph on Passiflora incarnata"]
+  },
+  {
+    "scientificName": "Allium sativum",
+    "commonNames": ["Ajo"],
+    "family": "Amaryllidaceae",
+    "category": "medicinal",
+    "description": "Planta bulbosa de uso culinario universal, con usos tradicionales medicinales.",
+    "medicinalUses": ["Uso tradicional como apoyo cardiovascular leve", "Propiedades antisépticas suaves"],
+    "toxicityWarning": "En grandes cantidades puede irritar el aparato digestivo y aumentar el riesgo de sangrado si se combina con anticoagulantes.",
+    "sources": ["EMA - Community herbal monograph on Allium sativum"]
+  }
+]
